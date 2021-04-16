@@ -3,35 +3,28 @@
 ## Fortnite UI glitches between controller and Kbm UI
 
 🤒 Symptom:
-
 Your GUI switches between the controller and keyboard mouse interface when you move with WASD, even though you have lock mouse input interface.
 
 ❌ Problem:
-
 If you alt-tab (out of focus) fortnite, it opens the tab menu, when you go back in the game and use "toggle map" bind before closing this menu, it'll get stuck. This is a Fortnite bug.
 
 ✅ Solution:
-
 Press ESC twice
 or
 open and close your inventory
 
 👀 Video:
-
 https://youtu.be/r8ZtYhhPZW0
 
 ## When you walk, it's regular keyboard movement
 
 🤒 Symptom:
-
 You have unbinded the WASD keyboard movement keys in the Fortnite settings and enabled the Wooting Double Movement, but you only get regular  keyboard or weird movement in Fortnite. When you disable the Wooting Double Movement, you can still walk around with WASD.
 
 ❌ Problem:
-
 Your Fortnite settings are glitched.
 
 ✅ Solution:
-
 Select a default setting preset from the Keyboard binding preset menu under Keyboard settings.
 
 ![Fortnite keyboard binding preset](https://i.imgur.com/7t73PAU.png)
@@ -39,20 +32,17 @@ Select a default setting preset from the Keyboard binding preset menu under Keyb
 ## Player slot 1 error, everything is setup but you can't move
 
 🤒 Symptom:
-
 You get the error window that you need to utilize player slot 1, but it's now in another player slot.
 OR
 You can't move at all in Fortnite while the Wooting DM application is running in the background enabled.
 
 ❌ Problem:
-
 The virtual controller is not in player slot 1. Fortnite only takes input from controllers connected to player slot 1. When multiple (virtual) gamepads are connected to your PC, it'll assign them to different player slots. Whenever you reconnect the device, it'll assign you to a new slot.
 
 ✅ Solution:
-
 Close down the Wooting DM app - Open your windows device manager and disconnect all (virtual) gamepad devices. If you have Key2Xinput, reWASD, or any other gamepad emulator running, close it down. Make sure it's also not running in the background hidden in the system tray. You can also force shut them through the task manager (`ctrl+alt+delete`).
 
-
+Open the Wooting DM app - It should now slot into player 1 and you should have movement. If not, restart your PC and repeat this process.
 
 ## ViGEmBus failed to install
 
