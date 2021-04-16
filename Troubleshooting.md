@@ -2,7 +2,7 @@
 
 ## 🚨 Fortnite UI glitches between controller and Kbm UI
 
-🤒 Symptom:
+🌡 Symptom:
 Your GUI switches between the controller and keyboard mouse interface when you move with WASD, even though you have lock mouse input interface.
 
 ❌ Problem:
@@ -18,7 +18,7 @@ https://youtu.be/r8ZtYhhPZW0
 
 ## 🚨 When you walk, it's regular keyboard movement not double movement
 
-🤒 Symptom:
+🌡 Symptom:
 You have unbinded the WASD keyboard movement keys in the Fortnite settings and enabled the Wooting Double Movement, but you only get regular  keyboard or weird movement in Fortnite. When you disable the Wooting Double Movement, you can still walk around with WASD.
 
 ❌ Problem:
@@ -31,7 +31,7 @@ Select a default setting preset from the Keyboard binding preset menu under Keyb
 
 ## 🚨 Player slot 1 error, everything is setup but you can't move
 
-🤒 Symptom:
+🌡 Symptom:
 You get the error window that you need to utilize player slot 1, but it's now in another player slot.
 OR
 You can't move at all in Fortnite while the Wooting DM application is running in the background enabled.
