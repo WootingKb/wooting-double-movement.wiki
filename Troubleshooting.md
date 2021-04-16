@@ -49,11 +49,12 @@ Open the Wooting DM app - It should now slot into player 1 and you should have m
 
 ## 🚨 ViGEmBus failed to install - Error Code 2503
 
-**Symptom:**
+**Symptom:** You get Error Code 2503 during installation or see an error popup mentioning Nefarius Virtual Gamepad Emulation Bus wasn't installed properly.
 
 **Problem:**
 ViGEm wasn't installed properly due to permission issues in your temp folder.
 
+**Solution:**
 You can first try to run the Wooting Double Movement app installer as administrator, it'll overwrite the existing installation and possible get the needed permissions. You can also directly download [the ViGEm driver](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.17.333) ([direct link](https://github.com/ViGEm/ViGEmBus/releases/download/setup-v1.17.333/ViGEmBusSetup_x64.msi)) and run it as administrator.
 
 Otherwise you can find the issue and solution here:
