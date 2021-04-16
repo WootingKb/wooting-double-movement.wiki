@@ -27,7 +27,7 @@ Your Fortnite settings are glitched.
 ✅ Solution:
 Select a default setting preset from the Keyboard binding preset menu under Keyboard settings.
 
-![Fortnite keyboard binding preset](https://imgur.com/7t73PAU)
+![Fortnite keyboard binding preset](https://imgur.com/a/I84LFQR)
 
 ## Remove/uninstall all gamepads through device manager
 How is this text
