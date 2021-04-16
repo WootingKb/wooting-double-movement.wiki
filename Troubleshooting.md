@@ -7,7 +7,7 @@ bla die bla
 
 ## Remove/uninstall all gamepads through device manager
 
-##ViGEmBus failed to install
+## ViGEmBus failed to install
 
-##How to install on Windows 7
+## How to install on Windows 7
 
