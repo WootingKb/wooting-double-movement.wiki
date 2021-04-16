@@ -29,11 +29,25 @@ Select a default setting preset from the Keyboard binding preset menu under Keyb
 
 ![Fortnite keyboard binding preset](https://i.imgur.com/7t73PAU.png)
 
-## Remove/uninstall all gamepads through device manager
-How is this text
+## Player slot 1 error, everything is setup but you can't move
+
+🤒 Symptom:
+You get the error window that you need to utilize player slot 1, but it's now in another player slot.
+OR
+You can't move at all in Fortnite while the Wooting DM application is running in the background enabled.
+
+❌ Problem:
+The virtual controller is not in player slot 1. Fortnite only takes input from controllers connected to player slot 1. When multiple (virtual) gamepads are connected to your PC, it'll assign them to different player slots. Whenever you reconnect the device, it'll assign you to a new slot.
+
+✅ Solution:
+Close down the Wooting DM app - Open your windows device manager and disconnect all (virtual) gamepad devices. If you have Key2Xinput, reWASD, or any other gamepad emulator running, close it down. Make sure it's also not running in the background hidden in the system tray. You can also force shut them through the task manager (`ctrl+alt+delete`).
+
+
 
 ## ViGEmBus failed to install
-How is this text
 
-### How to install on Windows 7
-You don't
+coming soon...
+
+## How to install on Windows 7
+
+coming soon...
