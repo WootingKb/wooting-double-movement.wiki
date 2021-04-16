@@ -11,7 +11,7 @@ Your GUI switches between the controller and keyboard mouse interface when you m
 **Problem:**
 If you alt-tab (out of focus) fortnite, it opens the tab menu, when you go back in the game and use "toggle map" bind before closing this menu, it'll get stuck. This is a Fortnite bug.
 
-**Solution:**
+**✅ Solution:**
 Press ESC twice
 or
 open and close your inventory
@@ -27,7 +27,7 @@ You have unbinded the WASD keyboard movement keys in the Fortnite settings and e
 **Problem:**
 Your Fortnite settings are glitched.
 
-**Solution:**
+**✅ Solution:**
 Select a default setting preset from the Keyboard binding preset menu under Keyboard settings.
 
 ![Fortnite keyboard binding preset](https://i.imgur.com/7t73PAU.png)
@@ -42,7 +42,7 @@ You can't move at all in Fortnite while the Wooting DM application is running in
 **Problem:**
 The virtual controller is not in player slot 1. Fortnite only takes input from controllers connected to player slot 1. When multiple (virtual) gamepads are connected to your PC, it'll assign them to different player slots. Whenever you reconnect the device, it'll assign you to a new slot.
 
-**Solution:**
+**✅ Solution:**
 Close down the Wooting DM app - Open your windows device manager and disconnect all (virtual) gamepad devices. If you have Key2Xinput, reWASD, or any other gamepad emulator running, close it down. Make sure it's also not running in the background hidden in the system tray. You can also force shut them through the task manager (`ctrl+alt+delete`).
 
 Open the Wooting DM app - It should now slot into player 1 and you should have movement. If not, restart your PC and repeat this process.
@@ -54,7 +54,7 @@ Open the Wooting DM app - It should now slot into player 1 and you should have m
 **Problem:**
 ViGEm wasn't installed properly due to permission issues in your temp folder.
 
-**Solution:**
+**✅ Solution:**
 You can first try to run the Wooting Double Movement app installer as administrator, it'll overwrite the existing installation and possible get the needed permissions. You can also directly download [the ViGEm driver](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.17.333) ([direct link](https://github.com/ViGEm/ViGEmBus/releases/download/setup-v1.17.333/ViGEmBusSetup_x64.msi)) and run it as administrator.
 
 Otherwise you can find the issue and solution here:
@@ -62,6 +62,14 @@ https://github.com/ViGEm/ViGEmBus/issues/91
 
 
 ## 🚨 How to install on Windows 7
+
+**Symptom:**
+You receive an error message that the Wooting Double Movement app is only for Windows 10.
+
+**Problem:**
+Latest version of ViGEm (controller emulator) is not supported for windows 7.
+
+**✅Solution**
 Download the Wooting Double Movement app and close the windows 10 only error that pops up.
 
 See [ViGEm windows 7](https://github.com/ViGEm/ViGEmBus/wiki/Prerequisites-for-Windows-7) instruction page and download:
