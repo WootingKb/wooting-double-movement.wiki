@@ -46,6 +46,8 @@ Open the Wooting DM app - It should now slot into player 1 and you should have m
 
 ## ViGEmBus failed to install
 
+Relevant issue: https://github.com/ViGEm/ViGEmBus/issues/91
+
 coming soon...
 
 ## How to install on Windows 7
