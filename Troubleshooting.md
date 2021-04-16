@@ -1,6 +1,13 @@
 Welcome to the wooting-double-movement wiki!
 
-## Issue 1
+## Fortnite UI glitch when using alt+tab
 bla die bla
 
-## Issue 2
+## Fortnite unable to unbind WASD in game
+
+## Remove/uninstall all gamepads through device manager
+
+##ViGEmBus failed to install
+
+##How to install on Windows 7
+
