@@ -19,7 +19,7 @@ open and close your inventory
 👀 Video:
 https://youtu.be/r8ZtYhhPZW0
 
-## 🚨 When you walk, it's regular keyboard movement not double movement
+## 🚨 When you walk, it's regular keyboard movement or worse
 
 **Symptom:**
 You have unbinded the WASD keyboard movement keys in the Fortnite settings and enabled the Wooting Double Movement, but you only get regular  keyboard or weird movement in Fortnite. When you disable the Wooting Double Movement, you can still walk around with WASD.
