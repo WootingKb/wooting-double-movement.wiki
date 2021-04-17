@@ -47,6 +47,9 @@ Close down the Wooting DM app - Open your windows device manager and disconnect 
 
 Open the Wooting DM app - It should now slot into player 1 and you should have movement. If not, restart your PC and repeat this process.
 
+If you're still having problem, you can uninstall the Xbox controllers from your device manager and then open the Wooting DM app.
+![Show Xbox 360 Controllers](https://i.imgur.com/zts1uCZ.png) ![Unistall xbox 360 controller](https://i.imgur.com/LCoB0Zo.png)
+
 ## 🚨 ViGEmBus failed to install - Error Code 2503
 
 **Symptom:** You get Error Code 2503 during installation or see an error popup mentioning Nefarius Virtual Gamepad Emulation Bus wasn't installed properly.
