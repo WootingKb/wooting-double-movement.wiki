@@ -40,7 +40,7 @@ When Fortnite is out of focus, you can get double movement, when it's in focus i
 **Problem:**
 Your missing Microsoft dependencies with clearance for the application.
 
-**✅ Solution**
+**✅ Solution:**
 Please install the latest version of [Microsoft Visual C++](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). [Direct download link](https://aka.ms/vs/16/release/vc_redist.x64.exe) 
 
 Alternative is to run the application as administrator - but this does not permanently fix the issue.
