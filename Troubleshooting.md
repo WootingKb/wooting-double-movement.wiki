@@ -1,6 +1,6 @@
 # Most common issues
 
-You can double check if everything was installed correct by going to [Gamepad Tester](https://gamepad-tester.com) - when you press WASD it'll show you 1 controller input moving around. If you see more than 1 controller, please refer to [Player slot 1 error](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-player-slot-1-error-everything-is-setup-but-you-cant-move).
+You can double check if everything was installed correct by going to [Gamepad Tester](https://gamepad-tester.com) - when you press WASD it'll show you 1 controller input moving around. If you see more than 1 controller, please refer to [Player slot 1 error](#-player-slot-1-error-everything-is-setup-but-you-cant-move).
 
 
 ## 🚨 Fortnite UI glitches between controller and Kbm UI
