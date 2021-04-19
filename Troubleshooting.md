@@ -38,7 +38,7 @@ Select a default setting preset from the Keyboard binding preset menu under Keyb
 When Fortnite is out of focus, you can get double movement, when it's in focus it doesn't work
 
 **Problem:**
-Your missing Microsoft dependencies with clearance for the application.
+You're missing Microsoft dependencies with clearance for the application.
 
 **✅ Solution:**
 Please install the latest version of [Microsoft Visual C++](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). [Direct download link](https://aka.ms/vs/16/release/vc_redist.x64.exe) 
