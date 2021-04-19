@@ -32,7 +32,7 @@ Select a default setting preset from the Keyboard binding preset menu under Keyb
 
 ![Fortnite keyboard binding preset](https://i.imgur.com/7t73PAU.png)
 
-## 🚨 When Fortnite is out of focus, you can get double movement
+## 🚨 Only when Fortnite is out of focus, you can get double movement
 
 **Symptom:**
 When Fortnite is out of focus, you can get double movement, when it's in focus it doesn't work
