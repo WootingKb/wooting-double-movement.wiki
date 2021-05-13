@@ -91,7 +91,7 @@ Latest version of ViGEm (controller emulator) is not supported for windows 7.
 Download the Wooting Double Movement app and close the windows 10 only error that pops up.
 
 See [ViGEm windows 7](https://github.com/ViGEm/ViGEmBus/wiki/Prerequisites-for-Windows-7) instruction page and download:
-* Xbox 360 Software 1.2: 64-Bit (English) [Direct download link](http://download.microsoft.com/download/6/9/4/69446ACF-E625-4CCF-8F56-58B589934CD3/Xbox360_64Eng.exe)
+* Xbox 360 Software 1.2: 64-Bit (English) [Download page](https://www.microsoft.com/accessories/en-id/d/xbox-360-controller-for-windows%EF%BB%BF)
 * Microsoft Security Advisory 3033929 for x64-based Systems [Direct download link](https://www.microsoft.com/en-us/download/details.aspx?id=46148)
 
 Restart your PC, then download and install [ViGEm version v1.16.116(https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.16.116) - [direct download link](https://github.com/ViGEm/ViGEmBus/releases/download/setup-v1.16.116/ViGEmBus_Setup_1.16.116.exe).
