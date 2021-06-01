@@ -107,6 +107,6 @@ See [ViGEm windows 7](https://github.com/ViGEm/ViGEmBus/wiki/Prerequisites-for-W
 * Install the Dot Net framework 4.8 [Download page](https://dotnet.microsoft.com/download/dotnet-framework/net48)
 * Microsoft Security Advisory 3033929 for x64-based Systems [Direct download link](https://www.microsoft.com/en-us/download/details.aspx?id=46148)
 
-Restart your PC, then download and install [ViGEm version v1.16.116(https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.16.116) - [direct download link](https://github.com/ViGEm/ViGEmBus/releases/download/setup-v1.16.116/ViGEmBus_Setup_1.16.116.exe).
+Restart your PC, then download and install [ViGEm version v1.16.116](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.16.116) - [direct download link](https://github.com/ViGEm/ViGEmBus/releases/download/setup-v1.16.116/ViGEmBus_Setup_1.16.116.exe).
 
 You can now use the Wooting Double movement on Windows 7.
