@@ -92,6 +92,8 @@ https://github.com/ViGEm/ViGEmBus/issues/91
 
 ## 🚨 How to install on Windows 7
 
+**NOTE:** Starting V1.2 we use the DualShock 4 (DS4) controller interface. Windows 7 might not always support the interface. In either case, we can't recommend our previous version using Xinput (Xbox Controller) as Microsoft has also remove legacy versions for the drivers and it's impossible to get unless it's from a 3rd party hosting website.
+
 **Symptom:**
 You receive an error message that the Wooting Double Movement app is only for Windows 10.
 
