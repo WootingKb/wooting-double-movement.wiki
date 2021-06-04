@@ -13,6 +13,16 @@ ViGEm was reinstalled with the update but something went wrong and now it doesn'
 **✅ Solution:**
 Download the [latest version of ViGEm](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.17.333) (The controller emulator software the Wooting double movement app runs on).
 
+## 🚨 Windows Smart Screen is blocking the app installation
+
+**Symptom:**
+When trying to install the application Windows gives a warning that the application isn't trusted (yet) and obscures the continue button as a hyperlink.
+
+**Problem:**
+Wooting Technologies B.V. windows software license was recently extended. This resets a lot of credibility built from past software releases and we need to build up credibility again with more downloads and installations. This is a standard window Windows shows to encourage software developers to pay licenses.
+
+**✅ Solution:**
+ignore it and confirm the installation.
 
 ## 🚨 Fortnite UI glitches between controller and Kbm UI
 
