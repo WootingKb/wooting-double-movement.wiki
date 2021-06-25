@@ -171,7 +171,21 @@ Shortcut: `Win` + `Shift` + `P` = PC screen only
 ## 🚨 Javascript main error
 
 **Symptom:**
+You see a Javascript main error popup when using the Wooting Double Movement app
 
 **Problem:**
+Certain required libraries were not installed due to permission issues or fault installation. These are required to run the ViGEm controller emulator.
 
 **✅ Solution:**
+
+Simple:
+1. Open the Wooting Double Movement installer as administrator.
+
+Elaborated:
+1. Uninstall Wooting, Keys2XInput or other emulator you've installed.
+2. Uninstall all virtual emulators from your Bluetooth & devices.
+3. Ensure the temp folder exists (%temp% & c:\Windows\Temp) and has the correct permissions[see ViGEm issue](https://github.com/ViGEm/ViGEmBus/issues/91).
+4. Restart your pc
+5. Install [ViGEm](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.17.333).
+6. Install [Microsoft Visual C++](https://aka.ms/vs/16/release/vc_redist.x64.exe).
+7. If u got no error during installation, install the wooting double movement app.
