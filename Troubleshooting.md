@@ -2,6 +2,18 @@
 
 You can double check if everything was installed correct by going to [Gamepad Tester](https://gamepad-tester.com) - when you press WASD it'll show you 1 controller input moving around. If you see more than 1 controller, please refer to [Player slot 1 error](#-player-slot-1-error-everything-is-setup-but-you-cant-move).
 
+# Index
+* [Updated to V1.3.1 and it doesn't work anymore](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-updated-to-v131-and-it-doesnt-work-anymore)
+* [Windows Smart Screen is blocking the app installation](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-windows-smart-screen-is-blocking-the-app-installation)
+* [Fortnite UI glitches between controller and Kbm UI](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-fortnite-ui-glitches-between-controller-and-kbm-ui)
+* [When you walk, it's regular keyboard movement or worse](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-when-you-walk-its-regular-keyboard-movement-or-worse)
+* [Only when Fortnite is out of focus, you can get double movement](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-only-when-fortnite-is-out-of-focus-you-can-get-double-movement)
+* [Player slot 1 error, everything is setup but you can't move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-player-slot-1-error-everything-is-setup-but-you-cant-move)
+* [ViGEmBus failed to install - Error Code 2503](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-vigembus-failed-to-install---error-code-2503)
+* [How to install on Windows 7](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-how-to-install-on-windows-7)
+* 
+
+
 ## 🚨 Updated to V1.3.1 and it doesn't work anymore
 
 **Symptom:**
@@ -110,7 +122,7 @@ You receive an error message that the Wooting Double Movement app is only for Wi
 **Problem:**
 Latest version of ViGEm (controller emulator) is not supported for windows 7.
 
-**✅Solution**
+**✅ Solution:**
 Download the Wooting Double Movement app and close the windows 10 only error that pops up.
 
 See [ViGEm windows 7](https://github.com/ViGEm/ViGEmBus/wiki/Prerequisites-for-Windows-7) instruction page and download:
@@ -120,3 +132,37 @@ See [ViGEm windows 7](https://github.com/ViGEm/ViGEmBus/wiki/Prerequisites-for-W
 Restart your PC, then download and install [ViGEm version v1.16.116](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.16.116) - [direct download link](https://github.com/ViGEm/ViGEmBus/releases/download/setup-v1.16.116/ViGEmBus_Setup_1.16.116.exe).
 
 You can now use the Wooting Double movement on Windows 7.
+
+## 🚨 When I load into a match, I am not able to move
+
+**Symptom:**
+When you start a new match and jump out of the bus, you can't move until after a while or once you've landed.
+
+**Problem:**
+Fortnite resets all input devices every new match and won't register until it receives either a controller button input or diagonal joystick input. Physical controller joysticks have natural joystick drift and are always active but the (fixed) deadzone of 5% in Fortnite prevents it from having any effect. The Wooting Double Movement Virtual Controller doesn't have any joystick drift.
+
+**✅ Solution:**
+While in the bus or when the match starts, press W+A or D to activate the controller inputs. If you have the movement binds on other keys, just make sure you have both forward and sideward movement pressed at the same time.
+
+## 🚨 Mouse moving to other applications with two monitors setup SAME AS "I get alt tabbed from the game"
+
+**Symptom:**
+In-game you often are alt tabbed out of the game or find your cursor on your other monitor.
+
+**Problem:**
+This is an issue unrelated to the Double Movement app, but rather a problem with how Fortnite handles the UI when you have a Gamepad and Mouse input at the same time.
+
+The Double Movement app emulates a gamepad Joystick to create their specific running directions from digital keys.
+When you open a menu interface like the Scoreboard or Inventory, your gamepad-movement and mouse inputs will fight on the UI whether to show Gamepad buttons or keyboard and mouse buttons.
+
+The setting 'Lock Input Method as Mouse' is supposed to prevent this, but is likely not working as intended. If you close your inventory, scoreboard, or other menu while the UI is in 'Gamepad Mode', your mouse will no longer get locked to the game window as a side effect to this problem.2
+
+**✅ Solution:**
+The only way to avoid this is by practicing some workarounds such as:
+* Don't walk with a menu open to avoid any UI bugs
+* You can still use the auto-run keybind to continue moving with the Inventory open
+
+Permanently avoid it:
+* Play with a single monitor enabled and fullscreen so the cursor can't leave the game window
+Shortcut: `Win` + `Shift` + `P` = PC screen only
+* Google other methods or retaining mouse cursor on single screen or application.
