@@ -3,16 +3,16 @@
 You can double check if everything was installed correct by going to [Gamepad Tester](https://gamepad-tester.com) - when you press WASD it'll show you 1 controller input moving around. If you see more than 1 controller, please refer to [Player slot 1 error](#-player-slot-1-error-everything-is-setup-but-you-cant-move).
 
 # Index
-* [Updated to V1.3.1 and it doesn't work anymore](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-updated-to-v131-and-it-doesnt-work-anymore)
-* [Windows Smart Screen is blocking the app installation](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-windows-smart-screen-is-blocking-the-app-installation)
-* [Fortnite UI glitches between controller and Kbm UI](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-fortnite-ui-glitches-between-controller-and-kbm-ui)
-* [When you walk, it's regular keyboard movement or worse](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-when-you-walk-its-regular-keyboard-movement-or-worse)
-* [Only when Fortnite is out of focus, you can get double movement](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-only-when-fortnite-is-out-of-focus-you-can-get-double-movement)
-* [Player slot 1 error, everything is setup but you can't move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-player-slot-1-error-everything-is-setup-but-you-cant-move)
-* [ViGEmBus failed to install - Error Code 2503](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-vigembus-failed-to-install---error-code-2503)
-* [How to install on Windows 7](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-how-to-install-on-windows-7)
-* [When I load into a match, I am not able to move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-when-i-load-into-a-match-i-am-not-able-to-move)
-* [Mouse moving to other applications with two monitors setup SAME AS "I get alt tabbed from the game"](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting/_edit#-mouse-moving-to-other-applications-with-two-monitors-setup-same-as-i-get-alt-tabbed-from-the-game)
+* [Updated to V1.3.1 and it doesn't work anymore](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-updated-to-v131-and-it-doesnt-work-anymore)
+* [Windows Smart Screen is blocking the app installation](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-windows-smart-screen-is-blocking-the-app-installation)
+* [Fortnite UI glitches between controller and Kbm UI](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-fortnite-ui-glitches-between-controller-and-kbm-ui)
+* [When you walk, it's regular keyboard movement or worse](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-when-you-walk-its-regular-keyboard-movement-or-worse)
+* [Only when Fortnite is out of focus, you can get double movement](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-only-when-fortnite-is-out-of-focus-you-can-get-double-movement)
+* [Player slot 1 error, everything is setup but you can't move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-player-slot-1-error-everything-is-setup-but-you-cant-move)
+* [ViGEmBus failed to install - Error Code 2503](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-vigembus-failed-to-install---error-code-2503)
+* [How to install on Windows 7](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-how-to-install-on-windows-7)
+* [When I load into a match, I am not able to move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-when-i-load-into-a-match-i-am-not-able-to-move)
+* [Mouse moving to other applications with two monitors setup SAME AS "I get alt tabbed from the game"](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-mouse-moving-to-other-applications-with-two-monitors-setup-same-as-i-get-alt-tabbed-from-the-game)
 
 
 ## 🚨 Updated to V1.3.1 and it doesn't work anymore
