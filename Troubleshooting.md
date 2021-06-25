@@ -167,3 +167,11 @@ Permanently avoid it:
 * Play with a single monitor enabled and fullscreen so the cursor can't leave the game window
 Shortcut: `Win` + `Shift` + `P` = PC screen only
 * Google other methods or retaining mouse cursor on single screen or application.
+
+## 🚨 Javascript main error
+
+**Symptom:**
+
+**Problem:**
+
+**✅ Solution:**
