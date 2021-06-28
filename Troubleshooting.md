@@ -9,7 +9,7 @@ You can double check if everything was installed correct by going to [Gamepad Te
 * [When you walk, it's regular keyboard movement or worse](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-when-you-walk-its-regular-keyboard-movement-or-worse)
 * [Only when Fortnite is out of focus, you can get double movement](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-only-when-fortnite-is-out-of-focus-you-can-get-double-movement)
 * [Player slot 1 error, everything is setup but you can't move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-player-slot-1-error-everything-is-setup-but-you-cant-move)
-* [ViGEmBus failed to install - Error Code 2503](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-vigembus-failed-to-install---error-code-2503)
+* [ViGEmBus (Nefarius Virtual Gamepad Emulation) failed to install - Error Code 2503](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-vigembus-failed-to-install---error-code-2503)
 * [How to install on Windows 7](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-how-to-install-on-windows-7)
 * [When I load into a match, I am not able to move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-when-i-load-into-a-match-i-am-not-able-to-move)
 * [Mouse moving to other applications with two monitors setup SAME AS "I get alt tabbed from the game"](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-mouse-moving-to-other-applications-with-two-monitors-setup-same-as-i-get-alt-tabbed-from-the-game)
@@ -100,7 +100,9 @@ If you're still having problem, you can uninstall the Xbox controllers from your
 ![Show Xbox 360 Controllers](https://i.imgur.com/zts1uCZ.png?1) 
 ![Unistall xbox 360 controller](https://i.imgur.com/LCoB0Zo.png?2)
 
-## 🚨 ViGEmBus failed to install - Error Code 2503
+## 🚨 ViGEmBus failed to install - "Wooting Double Movement Error" / Error Code 2503
+
+![](https://i.imgur.com/ZY6cVpL.png)
 
 **Symptom:** You get Error Code 2503 during installation or see an error popup mentioning Nefarius Virtual Gamepad Emulation Bus wasn't installed properly.
 
