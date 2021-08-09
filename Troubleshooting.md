@@ -130,6 +130,7 @@ Latest version of ViGEm (controller emulator) is not supported for windows 7.
 Download the Wooting Double Movement app and close the windows 10 only error that pops up.
 
 See [ViGEm windows 7](https://github.com/ViGEm/ViGEmBus/wiki/Prerequisites-for-Windows-7) instruction page and download:
+* Microsoft Security Advisory 3033929 for x64-based Systems (Certificates needed for the Dot NET Framework) [Direct download link](https://www.microsoft.com/en-us/download/confirmation.aspx?id=46148)
 * Install the Dot Net framework 4.8 [Download page](https://dotnet.microsoft.com/download/dotnet-framework/net48)
 * Microsoft Security Advisory 3033929 for x64-based Systems [Direct download link](https://www.microsoft.com/en-us/download/details.aspx?id=46148)
 
