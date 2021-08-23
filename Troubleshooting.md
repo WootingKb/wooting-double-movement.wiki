@@ -14,7 +14,7 @@ You can double check if everything was installed correct by going to [Gamepad Te
 * [When I load into a match, I am not able to move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-when-i-load-into-a-match-i-am-not-able-to-move)
 * [Mouse moving to other applications with two monitors setup SAME AS "I get alt tabbed from the game"](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-mouse-moving-to-other-applications-with-two-monitors-setup-same-as-i-get-alt-tabbed-from-the-game)
 * [Javascript main error](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-javascript-main-error)
-* [Not able to turbo build while strafing](
+* [Not able to turbo build while strafing](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-not-able-to-turbo-build-while-strafing)
 
 
 ## 🚨 Updated to V1.3.1 and it doesn't work anymore
