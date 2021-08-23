@@ -14,6 +14,7 @@ You can double check if everything was installed correct by going to [Gamepad Te
 * [When I load into a match, I am not able to move](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-when-i-load-into-a-match-i-am-not-able-to-move)
 * [Mouse moving to other applications with two monitors setup SAME AS "I get alt tabbed from the game"](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-mouse-moving-to-other-applications-with-two-monitors-setup-same-as-i-get-alt-tabbed-from-the-game)
 * [Javascript main error](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-javascript-main-error)
+* [Not able to turbo build while strafing](
 
 
 ## 🚨 Updated to V1.3.1 and it doesn't work anymore
@@ -193,3 +194,16 @@ Elaborated:
 5. Install [ViGEm](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.17.333).
 6. Install [Microsoft Visual C++](https://aka.ms/vs/16/release/vc_redist.x64.exe).
 7. If u got no error during installation, install the wooting double movement app.
+
+## 🚨 not able to turbo build while strafing
+
+**Symptom:**
+You try to turbo build while strafing but it doesn't work. Even though you setup all the settings correct.
+
+**Problem:**
+The Double Movement app emulates a Gamepad Joystick to create their specific running directions from digital keys. Due to this emulation, your controller settings in Fortnite may affect the behavior of the game.
+
+**✅ Solution:**
+To solve this you should change the controller settings to match the behavior of your keyboard and mouse settings. For most players, resetting the controller settings tab will solve their settings conflicts.
+
+![](https://user-images.githubusercontent.com/2780639/122992028-f8132180-d3a5-11eb-86ff-a074e91d80df.png)
