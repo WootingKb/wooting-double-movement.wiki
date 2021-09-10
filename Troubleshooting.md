@@ -17,10 +17,10 @@ You can double check if everything was installed correct by going to [Gamepad Te
 * [Not able to turbo build while strafing](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-not-able-to-turbo-build-while-strafing)
 
 
-## 🚨 Updated to V1.3.1 and it doesn't work anymore
+## 🚨 Updated to V1.4.0 and it doesn't work anymore
 
 **Symptom:**
-After the Wooting Double Movement app updated to v1.3.1 it stopped to work, but everything is setup correct.
+After the Wooting Double Movement app updated to V1.4.0 it stopped to work, but everything is setup correct.
 
 **Problem:**
 ViGEm was reinstalled with the update but something went wrong and now it doesn't emulate the virtual controller anymore.
