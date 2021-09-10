@@ -26,7 +26,7 @@ After the Wooting Double Movement app updated to V1.4.0 it stopped to work, but 
 ViGEm was reinstalled with the update but something went wrong and now it doesn't emulate the virtual controller anymore.
 
 **✅ Solution:**
-Download the [latest version of ViGEm](https://github.com/ViGEm/ViGEmBus/releases/tag/setup-v1.17.333) (The controller emulator software the Wooting double movement app runs on).
+Download the [latest version of ViGEm](https://github.com/ViGEm/ViGEmBus/releases/latest) (The controller emulator software the Wooting double movement app runs on).
 
 ## 🚨 Windows Smart Screen is blocking the app installation
 
