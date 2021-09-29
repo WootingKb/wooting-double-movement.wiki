@@ -74,12 +74,17 @@ Select a default setting preset from the Keyboard binding preset menu under Keyb
 When Fortnite is out of focus, you can get double movement, when it's in focus it doesn't work
 
 **Problem:**
-You're missing Microsoft dependencies with clearance for the application.
+You're missing Microsoft dependencies with clearance for the application or you don't have the same folder permissions for the application and game. This will result in the game not being able to read the application.
 
 **✅ Solution:**
-Please install the latest version of [Microsoft Visual C++](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). [Direct download link](https://aka.ms/vs/16/release/vc_redist.x64.exe) 
+Please install the latest version of [Microsoft Visual C++](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0). [Direct download link](https://aka.ms/vs/16/release/vc_redist.x64.exe)
 
-Alternative is to run the application as administrator - but this does not permanently fix the issue.
+* The Wooting app needs to be started with the same permissions as the game (recommended as a normal user and not admin) You can find the permissions when right-click on application and viewing permissions. You will need to do the same for the Wooting app.
+* The file owner and permissions for the Wooting app data folders needs to be correct for its program and temp folder. Here is a link to a batch file fixing a potential wrong ownership: 
+
+[Discord message link to bat file.](https://discord.com/channels/167181566978555904/789735295120703499/879339882911268864)
+
+Please note after downloading: Due to security reasons your OS will most likely warn you about potential harm because the source is unknown and so the file isn't trustworthy. In order to run it you need to allow the download and then the execution. Of course because it's a batch the code can be easily inspected 
 
 ## 🚨 Player slot 1 error, everything is setup but you can't move
 
