@@ -3,7 +3,7 @@
 You can double check if everything was installed correct by going to [Gamepad Tester](https://gamepad-tester.com) - when you press WASD it'll show you 1 controller input moving around. If you see more than 1 controller, please refer to [Player slot 1 error](#-player-slot-1-error-everything-is-setup-but-you-cant-move).
 
 # Index
-* [I can't move in tanks](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-updated-to-v131-and-it-doesnt-work-anymore)
+* [I can't move in tanks](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#i-cant-move-in-tanks)
 * [Updated to V1.4.0 and it doesn't work anymore](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-updated-to-v131-and-it-doesnt-work-anymore)
 * [Windows Smart Screen is blocking the app installation](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-windows-smart-screen-is-blocking-the-app-installation)
 * [Fortnite UI glitches between controller and Kbm UI](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-fortnite-ui-glitches-between-controller-and-kbm-ui)
