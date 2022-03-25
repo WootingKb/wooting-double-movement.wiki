@@ -3,6 +3,7 @@
 You can double check if everything was installed correct by going to [Gamepad Tester](https://gamepad-tester.com) - when you press WASD it'll show you 1 controller input moving around. If you see more than 1 controller, please refer to [Player slot 1 error](#-player-slot-1-error-everything-is-setup-but-you-cant-move).
 
 # Index
+* [I can't move in tanks](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-updated-to-v131-and-it-doesnt-work-anymore)
 * [Updated to V1.4.0 and it doesn't work anymore](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-updated-to-v131-and-it-doesnt-work-anymore)
 * [Windows Smart Screen is blocking the app installation](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-windows-smart-screen-is-blocking-the-app-installation)
 * [Fortnite UI glitches between controller and Kbm UI](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-fortnite-ui-glitches-between-controller-and-kbm-ui)
@@ -15,6 +16,17 @@ You can double check if everything was installed correct by going to [Gamepad Te
 * [Mouse moving to other applications with two monitors setup SAME AS "I get alt tabbed from the game"](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-mouse-moving-to-other-applications-with-two-monitors-setup-same-as-i-get-alt-tabbed-from-the-game)
 * [Javascript main error](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-javascript-main-error)
 * [Not able to turbo build while strafing](https://github.com/WootingKb/wooting-double-movement/wiki/Troubleshooting#-not-able-to-turbo-build-while-strafing)
+
+## I can't move in tanks
+
+**Symptom:**
+Double movement active, you can't move in tanks.
+
+**Problem:**
+Fortnite developer oversight/bug. When Lock mouse input is enabled, it disables controller movement in tanks. It doesn't disable it in other vehicles, it's most likely a developer oversight.
+
+**✅ Solution:**
+Bind the keyboard movement keys to any other 4 keys, so you can move around inside the tank. On the arrow keys for example.
 
 
 ## 🚨 Updated to V1.4.0 and it doesn't work anymore
