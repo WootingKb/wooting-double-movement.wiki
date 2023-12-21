@@ -94,7 +94,7 @@ Please install the latest version of [Microsoft Visual C++](https://support.micr
 * The Wooting app needs to be started with the same permissions as the game (recommended as a normal user and not admin) You can find the permissions when right-click on application and viewing permissions. You will need to do the same for the Wooting app.
 * The file owner and permissions for the Wooting app data folders needs to be correct for its program and temp folder. Here is a link to a batch file fixing a potential wrong ownership: 
 
-[Discord message link to bat file.](https://discord.com/channels/167181566978555904/789735295120703499/879339882911268864)
+[Link to bat file.](https://wooting-web-files.ams3.cdn.digitaloceanspaces.com/public/Repair_Ownership_of_the_Wooting_Double_Movement_Tool.bat)
 
 Please note after downloading: Due to security reasons your OS will most likely warn you about potential harm because the source is unknown and so the file isn't trustworthy. In order to run it you need to allow the download and then the execution. Of course because it's a batch the code can be easily inspected 
 
